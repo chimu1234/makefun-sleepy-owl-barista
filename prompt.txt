@@ -1,0 +1,31 @@
+Entry title: Sleepy Owl Barista's First Latte Art: One Eye Open, Heart Leaning Left
+
+Image generation prompt (v1):
+Cozy storybook illustration, square 1024x1024, one single huge subject filling
+about 80% of the frame: a tiny sleepy owl barista with round fluffy
+brown-and-cream feathers, wearing a cream cafe apron, leaning over an
+oversized ceramic mug in the lower foreground. The owl tilts a small stainless
+steel milk pitcher with both wings, pouring one thin continuous white stream
+of steamed milk into the mug. In the mug's latte foam is a hilariously
+crooked heart: one lobe huge and round, the other lobe a tiny nub, the
+heart's tip bent sideways like a comma, clearly lopsided and funny. The owl
+has one eye half-shut under a drooping eyelid and the other eye wide open and
+earnest, head feathers ruffled in a few clear tufts, a small sleepy
+expression. One single tiny letter Z drifts near the half-shut eye. Warm dawn
+window light from the left, plain soft warm cafe wall background, completely
+uncluttered, no other props, no other animals, no text, no words, no signage.
+Soft painterly children's picture-book style, warm amber and cream palette,
+high contrast between the owl, the white milk stream and the dark coffee
+surface so everything reads clearly at thumbnail size.
+
+Revision 1 (heart crookedness): edit v1 keeping everything the same, change
+only the foam heart to be hilariously crooked — left lobe huge, right lobe a
+tiny nub, tip bent sideways like a comma. Result overshot: the heart shape
+was lost and read as a foam blob, so it was rejected.
+
+Revision 2 (heart shape restored, still lopsided): edit v1 keeping everything
+the same, change only the latte art to a clearly recognizable white foam
+heart that leans diagonally — left lobe big and round, right lobe much
+smaller and squished, bottom point bent off to one side — still unmistakably
+a heart at thumbnail size. This version shipped, quantized to a 256-colour
+PNG (1024x1024, 745,697 bytes) to fit the 1 MiB gate.
